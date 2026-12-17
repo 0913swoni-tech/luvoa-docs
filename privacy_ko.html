@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" translate="no" class="notranslate">
 <head>
   <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LUVOA 개인정보 처리방침</title>
   <style>
@@ -20,9 +21,40 @@
     .highlight-box { background: rgba(56, 189, 248, 0.04); border-left: 3px solid #38BDF8; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #E2E8F0; line-height: 1.7; }
     .footer-contact { margin-top: 36px; padding-top: 20px; border-top: 1px solid #1F2937; font-size: 13.5px; color: #64748B; text-align: center; line-height: 1.8; }
     .footer-contact a { color: #38BDF8; text-decoration: none; }
+      /* LUVOA-NAV-CSS-START */
+    body { padding-top: 0 !important; }
+    .lnav-bar { position: sticky; top: 0; z-index: 100; margin: 0 -16px 28px -16px; background: rgba(0,0,0,0.88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .lnav-in { max-width: 960px; margin: 0 auto; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .lnav-brand { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #F8FAFC; letter-spacing: 0.04em; white-space: nowrap; }
+    .lnav-dot { width: 7px; height: 7px; background: #38BDF8; transform: rotate(45deg); flex-shrink: 0; }
+    .lnav-menu { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .lnav-btn { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; font-size: 12.5px; color: #94A3B8; text-decoration: none; border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s ease; white-space: nowrap; }
+    .lnav-btn:hover { color: #FFFFFF; border-color: rgba(56,189,248,0.45); background: rgba(56,189,248,0.08); }
+    .lnav-btn.active { color: #38BDF8; border-color: rgba(56,189,248,0.6); background: rgba(56,189,248,0.12); font-weight: 600; }
+    .lnav-home { display: none; }
+    .lnav-lang-wrap { display: inline-flex; align-items: center; gap: 4px; background: #0A0D12; border: 1px solid rgba(255,255,255,0.16); border-radius: 999px; padding: 4px 10px; }
+    .lnav-lang-wrap:focus-within { border-color: #38BDF8; }
+    .lnav-sel { background: transparent; color: #E2E8F0; border: none; font-size: 12.5px; cursor: pointer; outline: none; }
+    .lnav-sel option { background: #0A0D12; color: #E2E8F0; }
+    @media (max-width: 640px) { .lnav-in { padding: 10px 12px; } .lnav-btn, .lnav-sel { font-size: 12px; } }
+    /* LUVOA-NAV-CSS-END */
   </style>
 </head>
 <body>
+  <!-- LUVOA-NAV-START -->
+  <header class="lnav-bar">
+    <div class="lnav-in">
+      <div class="lnav-brand"><span class="lnav-dot"></span>주식회사 프라임노드 · LUVOA</div>
+      <nav class="lnav-menu">
+        <a class="lnav-btn lnav-keep active" data-base="privacy_ko.html" href="privacy_ko.html">개인정보 처리방침</a>
+        <a class="lnav-btn lnav-keep" data-base="terms_ko.html" href="terms_ko.html">서비스 이용약관</a>
+        <a id="lnav-home" class="lnav-btn lnav-home" href="https://primenode.co.kr/">법인 홈</a>
+        <span class="lnav-lang-wrap">&#x1F310;<select id="lnav-lang" class="lnav-sel" data-doc="privacy" aria-label="Language"><option value="ko" selected>한국어</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="hi">हिन्दी</option><option value="id">Bahasa Indonesia</option><option value="pt">Português</option><option value="ru">Русский</option><option value="th">ไทย</option><option value="vi">Tiếng Việt</option><option value="zh_cn">简体中文</option><option value="zh_tw">繁體中文</option></select></span>
+      </nav>
+    </div>
+  </header>
+  <script>(function(){var p=new URLSearchParams(location.search),w=p.get('src')==='web',q=w?'?src=web':'';if(w){var h=document.getElementById('lnav-home');if(h)h.style.display='inline-flex';document.querySelectorAll('.lnav-keep').forEach(function(a){a.href=a.getAttribute('data-base')+q;});}var s=document.getElementById('lnav-lang');if(s)s.addEventListener('change',function(){location.href=s.getAttribute('data-doc')+'_'+s.value+'.html'+q;});})();</script>
+  <!-- LUVOA-NAV-END -->
   <div class="container">
     <div class="meta-tags">
       <span class="badge">개인정보 처리방침</span>
